@@ -1,2 +1,2 @@
-# project-basdat
+# project-smt 2
 tugas akhir
